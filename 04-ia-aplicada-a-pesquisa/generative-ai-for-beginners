@@ -1,0 +1,33 @@
+# Generative AI for Beginners (Lições 1–18) — Síntese Consolidada
+
+- **Status:** Concluído
+- **Repositório de referência:** `generative-ai-for-beginners` (fork no perfil `MAGNUMATOS`)
+- **Coleção no Microsoft Learn:** *Generative AI for Beginners* (18 seções estruturadas)
+
+## Bloco 1 — Fundamentos, Modelos, Ética e Prompts (Lições 1 a 5)
+- **Lição 1 — Introduction to Generative AI and LLMs:** compreensão do funcionamento de modelos generativos e grandes modelos de linguagem (LLMs) na geração de conteúdo a partir de padrões estatísticos e contexto.
+- **Lição 2 — Exploring and Comparing Different LLMs:** critérios para avaliar e comparar arquiteturas, capacidades, janelas de contexto, custos e adequação de diferentes LLMs a cada tarefa.
+- **Lição 3 — Using Generative AI Responsibly:** princípios de uso responsável, mitigação de vieses, segurança, transparência e governança na criação de aplicações de IA.
+- **Lição 4 — Understanding Prompt Engineering Fundamentals:** práticas essenciais para estruturar instruções claras, delimitar contexto e reduzir ambiguidades.
+- **Lição 5 — Creating Advanced Prompts:** técnicas avançadas de engenharia de prompts para melhorar precisão, consistência e raciocínio em respostas complexas.
+
+## Bloco 2 — Aplicações, Dados, Ferramentas e UX (Lições 6 a 12)
+- **Lição 6 — Building Text Generation Applications:** fundamentos para construir aplicações voltadas à geração de textos estruturados e fluxos de conteúdo.
+- **Lição 7 — Building Chat Applications:** técnicas para projetar e integrar aplicações conversacionais mantendo histórico, contexto e fluidez.
+- **Lição 8 — Building Search Apps & Vector Databases:** uso de *embeddings* e bancos de dados vetoriais para busca semântica baseada em similaridade de significado.
+- **Lição 9 — Building Image Generation Applications:** princípios e fluxos de criação de aplicações para geração e manipulação de imagens com IA.
+- **Lição 10 — Building Low Code AI Applications:** desenvolvimento acelerado de soluções de IA utilizando ferramentas *low-code*.
+- **Lição 11 — Integrating External Applications with Function Calling:** conexão de modelos a sistemas e APIs externas por meio de *function calling* para executar ações e buscar dados em tempo real.
+- **Lição 12 — Designing UX for AI Applications:** princípios de experiência do usuário (UX) específicos para interfaces probabilísticas e conversacionais.
+
+## Bloco 3 — Segurança, Ciclo de Vida, RAG, Modelos Abertos, Agentes e Fine-Tuning (Lições 13 a 18)
+- **Lição 13 — Securing Your Generative AI Applications:** ameaças comuns em sistemas de IA (como injeção de prompt e vazamento de dados) e camadas de defesa.
+- **Lição 14 — The Generative AI Application Lifecycle:** gestão do ciclo de vida da aplicação, avaliação contínua, monitoramento e práticas de LLMOps.
+- **Lição 15 — Retrieval Augmented Generation (RAG) and Vector Databases:** combinação de recuperação de documentos em bases vetoriais com geração para fundamentar respostas em fontes específicas.
+- **Lição 16 — Open Source Models:** exploração e uso de modelos *open-source* (como os disponíveis no Hugging Face) para controle, flexibilidade e implantação.
+- **Lição 17 — AI Agents:** arquitetura e funcionamento de agentes de IA capazes de planejar etapas, usar ferramentas e atuar de forma orientada a objetivos.
+- **Lição 18 — Fine-Tuning LLMs:** quando, por que e como realizar *fine-tuning* em LLMs para especializar comportamento, formato ou domínio.
+
+## Conexão prática com meus estudos e projetos
+- Aplicar **RAG e busca vetorial (Lições 8 e 15)** na consulta e organização de referências científicas em Biomedicina, Neurociências e Microbioma.
+- Manter **segurança e separação de contexto (Lições 3 e 13)** junto às técnicas de *prompts* e agentes estudadas no Microsoft Learn.
